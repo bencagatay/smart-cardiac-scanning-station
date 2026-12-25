@@ -1,0 +1,6 @@
+wfdb>=4.3
+tensorflow>=2.20
+numpy
+scipy
+scikit-learn
+matplotlib
